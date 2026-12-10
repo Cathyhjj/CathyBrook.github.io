@@ -139,6 +139,13 @@
   ],
   "talks": [
     {
+      "title": "Invited Talk: Winter AI for Materials & Chemistry Workshop (AI4MC 2026)",
+      "date": "2026-12-03",
+      "awarder": "Microsoft Research New England, Cambridge, MA",
+      "url": "https://ai4mc26.github.io/",
+      "summary": "Toward an Agentic Ecosystem for Intelligent X-ray Absorption Spectroscopy"
+    },
+    {
       "title": "Invited Talk: Automation and Self-Driving Labs Workshop",
       "date": "2026-09-01",
       "awarder": "Advanced Light Source, Berkeley",
